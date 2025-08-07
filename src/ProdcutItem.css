@@ -1,0 +1,29 @@
+.product-item {
+    background-color:#ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.product-item:hover {
+    transform: scale(1.02);
+}
+
+.product-item h2 {
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.product-item .price {
+    font-size: 1.2rem;
+    color: #27ae60;
+    margin: 10px 0;
+}
+
+.product-item .description {
+     color: #555;
+     font-size: 0.95rem;
+}
